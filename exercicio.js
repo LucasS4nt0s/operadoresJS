@@ -31,7 +31,7 @@
       "quant": 18
    }
 
-   const taxaOperacional = 15.00;
+   const taxaOperacional = 0.15;
    const clienteAtendidos = 30;
 
    let cookies = {
@@ -43,7 +43,7 @@
 
    console.log("1 - Faturamento Bruto: R$", faturamentoBruto);
 
-   let faturamentoLiquido = faturamentoBruto - taxaOperacional;
+   let faturamentoLiquido = faturamentoBruto - (faturamentoBruto * taxaOperacional);
 
    console.log("2 - Fatuamento Liquido: R$", faturamentoLiquido)
 
